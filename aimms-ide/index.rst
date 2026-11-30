@@ -2,7 +2,7 @@ AIMMS and Solvers
 ================================
 
 .. toctree::
-    :maxdepth: 5
+    :maxdepth: 1
 
     Aimms/index
     Solvers/index

@@ -12,6 +12,7 @@ your project. This chapter describes the various tools available in
 AIMMS for making such customizations.
 
 .. toctree::
+   :maxdepth: 1
 
    aimms-execution-options
    end-user-project-setup

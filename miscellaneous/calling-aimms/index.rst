@@ -13,6 +13,7 @@ available through the AIMMS- specific Application Programming Interface
 (API) provided by this DLL.
 
 .. toctree::
+   :maxdepth: 1
 
    aimms-command-line-options
    calling-aimms-from-external-applications

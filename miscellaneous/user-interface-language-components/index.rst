@@ -23,6 +23,7 @@ per functional category. A complete function reference is made available
 as part of the AIMMS documentation in :doc:`user-interface-related-functions/index`.
 
 .. toctree::
+   :maxdepth: 1
 
    updatability-of-identifiers
    setting-colors-within-the-model

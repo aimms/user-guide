@@ -4,7 +4,7 @@ Creating and Managing a Model
 
 
 .. toctree::
-   :maxdepth: 2
+   :maxdepth: 1
 
    the-model-explorer/index
    identifier-declarations/index
