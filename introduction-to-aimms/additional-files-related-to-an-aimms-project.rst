@@ -104,7 +104,7 @@ Project User Files
 .. warning:: 
   
   The AIMMS WinUI and Project User Files are deprecated, please refer to :doc:`deprecation-table`. 
-  You may use the :doc:`webui/index` instead, the :doc:`pro/user-man` and :doc:`Articles/120/120-pro-user-groups`
+  You may use the :doc:`webui/index` instead, the :doc:`pro/user-man` and :doc:`articles/120/120-pro-user-groups`
 
 .. rubric:: Project user files
 

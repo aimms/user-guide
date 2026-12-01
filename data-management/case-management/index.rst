@@ -32,6 +32,7 @@ Furthermore, the :doc:`dataexchange/index` is the prefered way nowadays to excha
 data between AIMMS and other softwares or applications, notably through a REST API.
 
 .. toctree::
+   :maxdepth: 1
 
    working-with-cases
    managing-multiple-case-selections

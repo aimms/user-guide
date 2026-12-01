@@ -2,6 +2,6 @@ Data Management
 ===============
 
 .. toctree::
-   :maxdepth: 2
+   :maxdepth: 1
 
    case-management/index

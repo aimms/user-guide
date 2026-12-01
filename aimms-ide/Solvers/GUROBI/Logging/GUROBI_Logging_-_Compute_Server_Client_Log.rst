@@ -28,5 +28,5 @@ parameter value "CSClientLog".
 
 **Learn more about** 
 
-*   `Compute Server <https://how-to.aimms.com/Articles/277/277-aimms-with-gurobi.html#compute-server>`_
+*   `Compute Server <https://how-to.aimms.com/articles/277/277-aimms-with-gurobi.html#compute-server>`_
 *	:any:`GMP::Solver::SetEnvironmentIntegerParameter`

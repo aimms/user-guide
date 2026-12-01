@@ -13,4 +13,4 @@ where this AIMMS PRO platform is already installed, maintained and scalable.
 
 .. rubric:: Publishing
 
-To prepare and publish your app, please refer to :doc:`Articles/33/33-pro-deploy-app` 
+To prepare and publish your app, please refer to :doc:`articles/33/33-pro-deploy-app` 

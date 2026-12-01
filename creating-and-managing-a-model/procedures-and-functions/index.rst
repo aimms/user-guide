@@ -13,6 +13,7 @@ execution code, allowing you to implement procedures and functions in a
 top-down approach.
 
 .. toctree::
+   :maxdepth: 1
 
    creating-procedures-and-functions
    declaration-of-arguments-and-local-identifiers

@@ -12,6 +12,7 @@ the domain of an identifier are propagated throughout the remainder of
 your model.
 
 .. toctree::
+   :maxdepth: 1
 
    adding-identifier-declarations
    identifier-attributes

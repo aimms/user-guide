@@ -89,6 +89,7 @@ these tools, whenever you want to commit your changes to an AIMMS
 project under version control.
 
 .. toctree::
+   :maxdepth: 1
 
    library-projects-and-the-library-manager
    guidelines-for-working-with-library-projects

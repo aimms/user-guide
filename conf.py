@@ -60,7 +60,12 @@ templates_path = ['_templates']
 # List of patterns, relative to source directory, that match files and
 # directories to ignore when looking for source files.
 # This pattern also affects html_static_path and html_extra_path.
-exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store']
+# .venv: uv sync creates it in the repo (locally and in CI); Sphinx must not read it.
+exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store', '.venv', '.venv-*']
+
+# Sphinx 5+ no longer looks up a plain :doc:`page` in the intersphinx inventories
+# (default ['std:doc']). The articles rely on it, so keep the Sphinx 4 behaviour.
+intersphinx_disabled_reftypes = []
 
 linkcheck_ignore = [
     r'https://search\.yahoo\.com/',
@@ -108,6 +113,7 @@ else:
 html_theme_options = {
 
     'doc_title' : 'User\'s Guide',
+    'home_search_suggestions': 'Model Explorer, Identifier Selector, Debugger, Math Program Inspector, Case management, Progress window',
     'home_page_title': 'AIMMS User\'s Guide',
     'home_page_description': "Creating and Managing a Model, Data management, External calls to AIMMS",
     'display_community_embeddable' : Display_3rd_Party_Extensions,
@@ -115,12 +121,9 @@ html_theme_options = {
     'google_tag_manager_id': 'GTM-5T37RFM',
     'generate_google_tag_manager' : Display_3rd_Party_Extensions,
     'display_algolia_search' : Display_3rd_Party_Extensions,
-    'algolia_appid': 'BH4D9OD16A', 
-    'algolia_appkey': 'f7e44f5b57ababa5c5ceb1e1087ae3b1', 
+    'algolia_appid': 'O7P0H7XDLZ', 
+    'algolia_appkey': 'acafdefd4d3b6319f20faf2c9052a24b', 
     'algolia_indexname': 'aimms',
-    'aimms_support_menu_id': 'documentation',
-    'generate_aimms_support_menu' : True,
-    'display_help_and_feedback' : True,
     'is_github' : True,
     'repo_url' : "https://github.com/aimms/user-guide",
     "navigation_depth": 7,
@@ -174,9 +177,22 @@ latex_documents = [
      u'AIMMS', 'manual', True),
 ]
 
-latex_logo = "AIMMS_logo_BlackWhite-PRINT-900x508.jpg"
+# latex_logo: set by sphinx-aimms-theme (the aimms logo in the PDF)
 
 latex_show_pagerefs = True
 
 
 numfig = True
+
+# Icons for the big sections: next to the page title and on the home page cards.
+# The names are the icons in sphinx-aimms-theme (sphinx_aimms_theme/icons).
+html_theme_options['section_icons'] = {
+    'introduction-to-aimms/index':         'info',
+    'creating-and-managing-a-model/index': 'tree',
+    'data-management/index':               'database',
+    'aimms-ide/index':                     'target',
+    'miscellaneous/index':                 'grid',
+}
+
+# Part of documentation.aimms.com: its menu is this site's sidebar, with this manual open in it.
+html_theme_options['parent_site'] = 'https://documentation.aimms.com/'

@@ -33,6 +33,7 @@ This chapter describes these mechanisms in full detail, together with
 the steps that are necessary to introduce them into your application.
 
 .. toctree::
+   :maxdepth: 1
 
    encryption
    user-authentication-and-authorization

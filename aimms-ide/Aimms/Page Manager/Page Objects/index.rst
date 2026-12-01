@@ -2,7 +2,7 @@ Page Objects
 ============
 
 .. toctree::
-    :maxdepth: 2
+    :maxdepth: 1
 
     Page_Objects_Introduction
     Page_Object_Properties

@@ -16,6 +16,7 @@ AIMMS offers a number of diagnostic tools, such as a debugger and a
 profiler, which will be discussed in this chapter.
 
 .. toctree::
+   :maxdepth: 1
 
    the-aimms-debugger
    the-aimms-profiler

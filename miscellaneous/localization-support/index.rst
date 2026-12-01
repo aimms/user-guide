@@ -31,5 +31,6 @@ built into AIMMS, and explains how you can use it to create a foreign
 version of an end-user application.
 
 .. toctree::
+   :maxdepth: 1
 
    localization-of-end-user-interfaces

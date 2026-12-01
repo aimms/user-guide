@@ -23,6 +23,7 @@ you understand how to create meaningful identifier selections with the
 different views.
 
 .. toctree::
+   :maxdepth: 1
 
    creating-identifier-selections
    viewing-identifier-selections

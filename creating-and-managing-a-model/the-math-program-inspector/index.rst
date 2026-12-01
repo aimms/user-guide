@@ -24,6 +24,7 @@ misbehaving mathematical programs. The example in the last section of
 this chapter is a direct reference to his work.
 
 .. toctree::
+   :maxdepth: 1
 
    introduction-and-motivation
    functional-overview

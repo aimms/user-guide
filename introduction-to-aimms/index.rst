@@ -4,7 +4,7 @@ AIMMS Basics
 
 
 .. toctree::
-   :maxdepth: 2
+   :maxdepth: 1
 
    creating-a-new-project
    modeling-tools

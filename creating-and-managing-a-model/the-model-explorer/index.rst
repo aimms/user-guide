@@ -13,6 +13,7 @@ can be added to the model tree. In addition, the basic principles of
 working with the **Model Explorer** are explained.
 
 .. toctree::
+   :maxdepth: 1
 
    what-is-the-model-explorer
    creating-and-managing-models
