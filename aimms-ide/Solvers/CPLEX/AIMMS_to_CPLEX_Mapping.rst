@@ -165,9 +165,6 @@ The table below shows in the left column the AIMMS CPLEX options; the middle col
    * - :doc:`General - Write Parameter File <General/CPLEX_General_-_Write_Parameter_File>`
      - 
      - 
-   * - :doc:`Logging - Backtrack <MIP/CPLEX_MIP_-_Backtrack>`
-     - MIP strategy backtrack
-     - CPX_PARAM_BTTOL
    * - :doc:`Logging - Barrier Display <Logging/CPLEX_Logging_-_Barrier_Display>`
      - Barrier display
      - CPX_PARAM_BARDISPLAY
@@ -192,6 +189,9 @@ The table below shows in the left column the AIMMS CPLEX options; the middle col
    * - :doc:`Logging - Tuning Display <Logging/CPLEX_Logging_-_Tuning_Display>`
      - Tune display
      - CPX_PARAM_TUNINGDISPLAY
+   * - :doc:`MIP - Backtrack <MIP/CPLEX_MIP_-_Backtrack>`
+     - MIP strategy backtrack
+     - CPX_PARAM_BTTOL
    * - :doc:`MIP - Branch <MIP/CPLEX_MIP_-_Branch>`
      - MIP strategy branch
      - CPX_PARAM_BRDIR

@@ -162,7 +162,7 @@ The table shows in the left column the parameters from CPLEX that can be set in 
    * - MIP pool replace
      - :doc:`MIP Solution Pool - Pool Replacement Strategy <MIP Solution Pool/CPLEX_MIP_Solp_-_Pool_Repl_Strat>`
    * - MIP strategy backtrack
-     - :doc:`Logging - Backtrack <MIP/CPLEX_MIP_-_Backtrack>`
+     - :doc:`MIP - Backtrack <MIP/CPLEX_MIP_-_Backtrack>`
    * - MIP strategy branch
      - :doc:`MIP - Branch <MIP/CPLEX_MIP_-_Branch>`
    * - MIP strategy dive
