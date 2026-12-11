@@ -26,6 +26,7 @@ the representative scenario.
 
 **Note** 
 
+*	This option only affects rows that do not contain a column for any stochastic variable. Rows that do contain a stochastic variable are generated as before, according to the stages of the stochastic variables and the scenario tree, so switching this option on does not generate additional rows for them.
 *	If a constraint contains a stochastic parameter but no stochastic variable then AIMMS will, by default, throw a warning, as controlled by the option **Warning Stochastic Programming Parameter without Variable**. This is also the case if this option is switched on.
 *	If this option is switched off then AIMMS will, by default, do a consistency check on the scenarios in the stochastic program, as controlled by the option **Warning Stochastic Programming Scenario Consistency**.
 
