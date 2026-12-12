@@ -5,7 +5,7 @@ MIP Free Solve Data
 ===================
 
 .. meta::
-   :description: Free the memory of the CPLEX MIP search, such as the branch-and-bound tree and cuts, before aimms solves the postsolve LP of a MIP model.
+   :description: Free the memory of the CPLEX MIP search before solving the postsolve LP of a MIP model, to reduce the memory use of large models.
    :keywords: CPLEX, MIP, memory, branch-and-bound tree, postsolve, solution pool, out of memory
 
 :Type:	Selection
@@ -25,3 +25,7 @@ This option only has effect if aimms solves a postsolve LP after the MIP solve, 
 *	The solution pool is no longer available after the solve.
 *	The Kappa attributes and the attributes of individual objectives of a multi-objective model cannot be retrieved with :aimms:func:`GMP::Instance::GetAttributeValue` after the solve.
 *	This option is only available for CPLEX 22.1.
+
+**Learn more about**
+
+*	:doc:`../../../Aimms/Options/Solvers General/Postsolve/Postsolve_-_MIP_Calculate_Sensitivity_Info`
