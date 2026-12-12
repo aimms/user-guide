@@ -6,6 +6,10 @@
 AIMMS to CPLEX Mapping
 ===========================
 
+.. meta::
+   :description: Look up which CPLEX parameter, in the interactive optimizer and the callable library, belongs to each CPLEX option in the aimms IDE.
+   :keywords: CPLEX, solver options, CPLEX parameters, parameter mapping, CPX_PARAM, interactive optimizer, callable library
+
 **Description** 
 
 The table below shows in the left column the AIMMS CPLEX options; the middle column displays the CPLEX parameters that are associated with them. The right column displays the constants used in the CPLEX C API.
@@ -285,6 +289,9 @@ The table below shows in the left column the AIMMS CPLEX options; the middle col
    * - :doc:`MIP Advanced - Lower Objective Stop <MIP Advanced/CPLEX_MIP_Advanced_-_Lower_Objective_Stop>`
      - MIP limits lowerobjstop
      - CPX_PARAM_LOWEROBJSTOP
+   * - :doc:`MIP Advanced - MIP Free Solve Data <MIP Advanced/cplex-mip-advanced-mip-free-solve-data>`
+     - 
+     - 
    * - :doc:`MIP Advanced - SubMIP Node Limit <MIP Advanced/CPLEX_MIP_Advanced_-_SubMIP_Node_Limit>`
      - MIP submip nodelimit
      - CPX_PARAM_SUBMIPNODELIMIT
